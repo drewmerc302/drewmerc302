@@ -38,12 +38,12 @@ Here are my projects:
 
 #### 🎸 Music & audio gear
 
-- 🎛 **NAM A2 → A1 Converter** ([code](https://github.com/drewmerc302/nam-a2a1-converter)) ⭐10
+- 🎛 **NAM A2 → A1 Converter** ([code](https://github.com/drewmerc302/nam-a2a1-converter))
   Distills Neural Amp Modeler A2 captures into GP-50-ready A1 `.nam` files. Standalone desktop converter for Windows, macOS, and Linux, with optional NVIDIA acceleration.
   Type: Desktop + ML
   Keywords: *Python, PyTorch, NAM, CUDA, cross-platform packaging*
 
-- 🎚 **Valeton GP-50 Editor** ([code](https://github.com/drewmerc302/valeton-gp50)) ⭐6
+- 🎚 **Valeton GP-50 Editor** ([code](https://github.com/drewmerc302/valeton-gp50))
   Browser-based preset editor for the Valeton GP-50 and GP-5: read, edit, reorder, rename, and write presets live over WebMIDI. SysEx protocol reverse-engineered from scratch. No vendor SDK, no backend.
   Type: Frontend + hardware protocol
   Keywords: *Python, WebMIDI, SysEx, reverse engineering*
