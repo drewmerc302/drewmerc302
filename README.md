@@ -3,9 +3,6 @@
 - 👔 Most recently **Director of Engineering at Audible (Amazon)**, with 21+ years in the industry, 14 of them at Amazon/Audible
 - 💬 Ask me about engineering leadership, org design and manager development, payments at global scale, operational excellence, and AI strategy for engineering orgs
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/andrewmercurio/) or andrew.m.mercurio[at]gmail.com
-- 💳 Opened an in-app-purchase revenue stream exceeding **$100M annually** across 9 marketplaces; led orgs of 25+ engineers through two reorgs and two manager transitions
-- 🤝 Developed 10+ engineers through promotion cycles on both SDE and SDM tracks; 250+ technical and leadership interviews as a hiring leader
-- 🤖 Built a department-wide AI promotion-readiness platform on the Claude API and MCP, cutting prep time 80% across 25+ cycles
 - 🛠 **Still writes code.** Everything below I designed, built, and shipped with AI assistance. Staying hands-on is what keeps my architecture reviews honest
 
 Here are my projects:
