@@ -60,6 +60,11 @@ Here are my projects:
 
 #### 🍎 Apple platform apps
 
+- 🧮 **Classy-O 80** ([code](https://github.com/drewmerc302/classyo80))
+  Faithful iPhone and iPad replica of the classic 8-digit desk calculator handed out in finance and consulting case interviews: truncating left-to-right math, the quirky percent key, K constants, memory, currency conversion, and cost/sell/margin keys. The engine was built test-first against every worked example in the original user's guide.
+  Type: iOS/iPadOS app
+  Keywords: *Swift, SwiftUI, Swift Testing, TDD, XcodeGen*
+
 - 📹 **PauseCam** ([code](https://github.com/drewmerc302/PauseCam))
   Pause and resume video recording on iPad and iPhone, something the stock iPad Camera app can't do. Shoot multiple scenes into one continuous clip with no editing. AVAssetWriter timestamp surgery under a SwiftUI camera UI.
   Type: iOS/iPadOS app
