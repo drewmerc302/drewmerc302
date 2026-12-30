@@ -6,7 +6,7 @@ I still write code. On my own time that's mostly guitar software and iPhone and 
 
 ### Guitar
 
-- [Guitar Tutor](https://github.com/drewmerc302/guitarTutor/tree/v2-ui): a practice app that runs in the browser. Open a Guitar Pro file or a PDF tab and it plays on an animated neck, so you can see where your fingers go. It also has scales, chords and drills. The link goes to version 2, which I'm working on now.
+- [Guitar Tutor](https://github.com/drewmerc302/guitarTutor): a practice app that runs in the browser. Open a Guitar Pro file or a PDF tab and it plays on an animated neck, so you can see where your fingers go. It also has scales, chords and drills.
 - [NAM A2 to A1 Converter](https://github.com/drewmerc302/nam-a2a1-converter): turns Neural Amp Modeler A2 captures into A1 files, for pedals that only load A1, like the Valeton GP-50. It's a desktop app for Windows, macOS and Linux.
 - [Valeton GP-50 Editor](https://github.com/drewmerc302/valeton-gp50): edits presets on a GP-50 or GP-5 over USB, from Chrome or Edge. I reverse-engineered the pedal's MIDI protocol to build it. You can [run it here](https://valeton-gp50-woad.vercel.app).
 
